@@ -1,0 +1,1 @@
+I actually have two of them running on raspberry pi 3s. they are in docker containers that only stop when told to stop. they are growing aloe vera thyme oregano among other herbs that I cannot grow in the winter time. This system is excellent for any small indoor grow.
