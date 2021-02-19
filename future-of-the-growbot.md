@@ -1,0 +1,1 @@
+gonna add sensors for humidity temperature. Gonna automate watering with a soil sensor. Setup a mongodb and crate user accounts. Also a mongodb of cycles according to different vegetable, flower herb flowering time. expand the programming
